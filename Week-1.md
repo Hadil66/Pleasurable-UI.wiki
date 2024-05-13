@@ -142,6 +142,6 @@ Daarna hebben Lisa en ik beide oriënterende schetsen gemaakt van de homepage om
 
 Vervolgens heb ik een breakdownschets gemaakt van de homepage. Het muisje is met gsap geanimeerd. Ook heeft de button een infinite animatie.
 
-<img width="750 src="https://github.com/Hadil24A/Pleasurable-UI/assets/144008714/bee7523f-418d-40bd-834f-48b196860702">
+<img width="750 src="https://github.com/Hadil24A/Pleasurable-UI/assets/144008714/b0ffb830-7348-49ad-9b8c-bba1ba7e3467">
 
 # Dinsdag 14 mei
