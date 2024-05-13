@@ -12,29 +12,25 @@ Responsive design + fetch
 Playlist toevoegen + redesign
 Homepage redesign
 
-**Maandag 13.05**
-planning + taakvaerdeling
+**Maandag 13.05:**
+Planning + Taakvaerdeling
 
-**Dinsdag 14.05**
-practicum + fectch klaar
+**Dinsdag 14.05:**
+Practicum + Fectch klaar
 
-**Woensdag 15.05**
-begin homepage
+**Woensdag 15.05:**
+Begin homepage
 
-**Donderdag 16.05**
+**Donderdag 16.05:**
 Verder aan persoonlijke taken
 
-**Vrijdag 17.05**
-Pull request  + branches - homepage af
-
+**Vrijdag 17.05:**
+Pull request  + Branches - Homepage afronden
 
 ***
 
-
 ### Code conventies
-
 Door code conventies op te stellen zorgen we ervoor dat het document overzichtelijk en geordend is.
-
 #### Inpringen
 Bij het inspringen hebben we afgesproken dat we het laten inspringen per element.
 
@@ -67,7 +63,6 @@ We gaan gebruik maken van comments waar het nodig is, bij JS is het een must, en
 ```
 
 #### Annotatie css
-
 Het CSS bestand delen we in door generieke css, de root, en font-face bovenaan in het document te zetten. Daaronder komt specifiekere css, voor de specifiekere css maken we gebruik van css nesting. Omdat nesting niet door elke browser wordt gesupport maken we ook gebruik van generieke css.
 
 ##### generieke css
@@ -136,11 +131,11 @@ Met het ontwerpen zijn we begonnen met een sitemap/uml-diagram te maken van de p
 
 <img width="750" alt="Scherm­afbeelding 2024-05-13 om 12 56 20" src="https://github.com/lisavanmansom/pleasurable-ui/assets/144007419/752781ab-154e-43c1-bf08-78ff80f1a1d9">
 
-Daarna hebben Lisa en ik beide oriënterende schetsen gemaakt van de homepage omdat we daarvan een re-design willen doen. Na het bespreken van beide schetsen hebben we elementen en het design gekozen, na dit heeft Hadil hiervan een nette breakdown schets gemaakt.
+Daarna hebben Lisa en ik oriënterende schetsen gemaakt van de homepage omdat we van plan zijn deze te re-designen. Na het bespreken van beide schetsen hebben we de elementen en het design gekozen.
 
 <img width="750" src="https://github.com/Hadil24A/Pleasurable-UI/assets/144008714/e12ceeac-5a24-437f-a3e0-3ca26ae4f390">
 
-Vervolgens heb ik een breakdownschets gemaakt van de homepage. Het muisje is met gsap geanimeerd. Ook heeft de button een infinite animatie.
+Vervolgens heb ik een breakdownschets gemaakt van de homepage. 
 
 <img width="750" src="https://github.com/Hadil24A/Pleasurable-UI/assets/144008714/b0ffb830-7348-49ad-9b8c-bba1ba7e3467">
 
