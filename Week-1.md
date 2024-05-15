@@ -139,4 +139,10 @@ Vervolgens heb ik een breakdownschets gemaakt van de homepage.
 
 <img width="750" src="https://github.com/Hadil24A/Pleasurable-UI/assets/144008714/b0ffb830-7348-49ad-9b8c-bba1ba7e3467">
 
-# Dinsdag 14 mei
+# Woensdag 15 mei
+## Analyseren
+**Afspraken pull request**: 
+- Misah: Lisa en Hadil
+- Patrick: Lisa en Hadil
+- Lisa: Misah en Patrik
+- Hadil: Misah en Patrick
