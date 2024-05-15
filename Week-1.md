@@ -146,3 +146,6 @@ Vervolgens heb ik een breakdownschets gemaakt van de homepage.
 - Patrick: Lisa en Hadil
 - Lisa: Misah en Patrik
 - Hadil: Misah en Patrick
+
+## Ontwerpen
+figma ontwerp
