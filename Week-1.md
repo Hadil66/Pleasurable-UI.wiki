@@ -1,6 +1,6 @@
 # Maandag 13 mei
 Pleasurable Interface
-> Ontwerp en maak voor een opdrachtgever een interface waar gebruikers blij van worden. Deze leertaak hoort bij sprint 11 "Pleasurable UI". Ik werk samen met [Lisa](https://github.com/lisavanmansom) en [Misah](https://github.com/MisahSaid) in een team voor onze opdrachtgever Tumi Mundo.  
+> Ontwerp en maak voor een opdrachtgever een interface waar gebruikers blij van worden. Deze leertaak hoort bij sprint 11 "Pleasurable UI". Ik werk samen met [Patrick](), [Lisa](https://github.com/lisavanmansom) en [Misah](https://github.com/MisahSaid) in een team voor onze opdrachtgever Tumi Mundo.  
 
 ## Analyseren
 ### Planning
