@@ -148,4 +148,10 @@ Vervolgens heb ik een breakdownschets gemaakt van de homepage.
 - Hadil: Misah en Patrick
 
 ## Ontwerpen
-figma ontwerp
+Vervolgens heb ik een verbeterd ontwerp gemaakt in Figma.
+
+<img src="https://github.com/Hadil24A/Pleasurable-UI/assets/144008714/96788990-f655-4df2-a6f1-887fc59ff22d" width="750px">
+
+
+
+
