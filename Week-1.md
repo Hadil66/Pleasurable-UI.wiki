@@ -153,5 +153,45 @@ Vervolgens heb ik een verbeterd ontwerp gemaakt in Figma.
 <img src="https://github.com/Hadil24A/Pleasurable-UI/assets/144008714/96788990-f655-4df2-a6f1-887fc59ff22d" width="750px">
 
 
+# Vrijdag 16 mei
+## Analyseren
+### Kampvuursessie 1
+
+**Wat willen jullie opleveren?**
+
+Een goede werkende responsive website met een homepage en een lessons-page met een clientside fetch. Onze focus ligt op enhancen, we willen PE als default zodat de website voor iedereen toegankelijk is.
+
+**Hoe ver zijn jullie?**
+
+Op dit moment hebben we een homepage redesign gemaakt, de lessons-page is grotendeels PE gemaakt, er moeten nog een aantal kleine aanpassingen zodat het PE de default is.
+
+**Wat moet er nog worden gedaan?**
+
+De lessons-page moet nog responsive worden gemaakt en een aantal aanpassingen om het helemaal PE te maken. Aan de homepage gaan we ook nog verder werken.
+
+**Hoe gaat de samenwerking? Wat gaat goed? Wat kan beter?**
+
+De samenwerking gaat tot nu toe goed. We hebben op maandag duidelijk afspraken en code conventies gemaakt waardoor het voor iedereen duidelijk is. Misschien kan de communicatie not wat beter en kunnen we misschien vaker standups doen zodat het duidelijk is waar iedereen mee bezig is.
+
+### Teamcanvas
+
+#### Doel (gezamenlijk  doel)
+
+Een website presenteren die meerdere animaties bevat maar wel PE is.
+
+Responsive design, PE als default in de webpages.
+
+#### Values (Welke waarden kiezen wij)
+
+Eerlijk voorop!
+
+#### Roles & skills (Benoem de specifieke rollen en taken van elk teamlid)
+
+We verdelen de taken aan de begin van de week, hierdoor veranderd de dynamiek in het team en kunnen we beter feedback op elkaar geven.
+
+#### Rules & activities
+
+Dit hebben we vastgelegd in het [projectboard.](https://github.com/users/lisavanmansom/projects/4)
+
 
 
