@@ -34,6 +34,6 @@ Ik heb de muis animatie aangepast. Ik heb gebruik gemaakt van keyframes. Ik heb 
 }
 ```
 
-<img src= "https://github.com/fdnd-task/pleasurable-ui/assets/144008714/b40e0ac3-c241-4c64-b4a0-4365f0a1019f" width="300px"> 
+<img src= "https://github.com/fdnd-task/pleasurable-ui/assets/144008714/b40e0ac3-c241-4c64-b4a0-4365f0a1019f" width="400px"> 
 
 
