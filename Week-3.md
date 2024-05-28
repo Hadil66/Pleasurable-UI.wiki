@@ -36,3 +36,38 @@ if (hour >= 6 && hour < 18) {
     document.documentElement.dataset.theme = 'nighttime';
 }
 ```
+
+# Dinsdag 28 mei
+## Schetsen'
+Ik heb een idee geschetst van de 'all playlist' page.  
+<img src="https://github.com/Hadil24A/Pleasurable-UI/assets/144008714/137bc11e-a7c8-4863-b661-20097476306e" width="300px"> 
+
+## Bouwen
+Bij het bouwen heb ik weer rekening gehouden met de code conventies. Nu heb ik dat gedaan door het nesten van de code.
+
+```
+.playlist-details {
+  padding: 1em;
+  border-radius: var(--radius-2);
+  transform: skew(-0.06turn);
+  rotate: -20deg;
+  width: max-content;
+  position: absolute;
+  top: 80%;
+  right: -20%;
+  background: linear-gradient(135deg, rgba(120, 117, 117, 0.555), rgba(97, 9, 119, 0.675));
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid var(--method-1-d2);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+
+  p {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+```
+
+<img src="https://github.com/Hadil24A/Pleasurable-UI/assets/144008714/8a56f739-e5ee-45f1-b553-46eefc394a7e" width="500px">  
+
