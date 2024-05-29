@@ -23,6 +23,14 @@ Ik heb voor beide thema's een root aangemaakt. Die worden met een `if ... else` 
 }
 ```
 
+> **Daytime theme:**
+
+<img src="https://github.com/Hadil24A/Pleasurable-UI/assets/144008714/783c2764-5724-40cd-b5ad-2e998fa7e308" width="450px">
+
+> **Nighttime theme:**
+
+<img src="https://github.com/Hadil24A/Pleasurable-UI/assets/144008714/48e3bf94-6f03-4481-b165-f5e9507db295" width="450px">
+
 ### JavaScript
 ```
 // Elementen selecteren (datum en tijd)
@@ -38,9 +46,13 @@ if (hour >= 6 && hour < 18) {
 ```
 
 # Dinsdag 28 mei
-## Schetsen'
+## Schetsen
 Ik heb een idee geschetst van de 'all playlist' page.  
-<img src="https://github.com/Hadil24A/Pleasurable-UI/assets/144008714/137bc11e-a7c8-4863-b661-20097476306e" width="300px"> 
+<img src="https://github.com/Hadil24A/Pleasurable-UI/assets/144008714/137bc11e-a7c8-4863-b661-20097476306e" height="300px"> 
+
+> Dit is het uiteindelijke design
+
+<img src="https://github.com/Hadil24A/Pleasurable-UI/assets/144008714/958dbdcb-af50-4e32-aca0-5ea90d22f4db" width="500px">  
 
 ## Bouwen
 Bij het bouwen heb ik weer rekening gehouden met de code conventies. Nu heb ik dat gedaan door het nesten van de code.
@@ -68,6 +80,3 @@ Bij het bouwen heb ik weer rekening gehouden met de code conventies. Nu heb ik d
   }
 }
 ```
-
-<img src="https://github.com/Hadil24A/Pleasurable-UI/assets/144008714/8a56f739-e5ee-45f1-b553-46eefc394a7e" width="500px">  
-
