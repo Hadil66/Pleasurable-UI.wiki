@@ -44,6 +44,7 @@ if (hour >= 6 && hour < 18) {
     document.documentElement.dataset.theme = 'nighttime';
 }
 ```
+[Commit](https://github.com/fdnd-task/pleasurable-ui/commit/933232b3c1d99a5692ce0bc8d081389e3cad2be7)
 
 # Dinsdag 28 mei
 ## Schetsen
@@ -80,3 +81,4 @@ Bij het bouwen heb ik weer rekening gehouden met de code conventies. Nu heb ik d
   }
 }
 ```
+[Commit](https://github.com/fdnd-task/pleasurable-ui/commit/044924e30a6e0d71ff176d28738b6a23d314d33d)
