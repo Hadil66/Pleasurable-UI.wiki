@@ -99,4 +99,4 @@ Na het mergen zijn we erachter gekomen dat de images ook op de 'lessons' page zi
 ## Testen
 <img src= "https://github.com/Hadil24A/Pleasurable-UI/assets/144008714/67e9337a-6122-4f46-9a68-7ca1eaeb06c3" width="400px">
 
-Door een aantal aanpassingen in het design is de toegankelijkheid ook naar beneden gegaan, op dit moment is de score 84.
+Door de aanpassingen in het design is de toegankelijkheid ook naar beneden gegaan, we hebben een score van 84.
