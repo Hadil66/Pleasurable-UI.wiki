@@ -82,3 +82,21 @@ Bij het bouwen heb ik weer rekening gehouden met de code conventies. Nu heb ik d
 }
 ```
 [Commit](https://github.com/fdnd-task/pleasurable-ui/commit/044924e30a6e0d71ff176d28738b6a23d314d33d)
+
+# Woensdag 29 mei
+## Integreren
+
+<img src= "https://github.com/Hadil24A/Pleasurable-UI/assets/144008714/76c11f55-55ee-49be-8c73-a5ac683a7935" width= "400px"> 
+
+Woensdag hebben we onze site gemerged, aangezien we allemaal in verschillende branches hebben gewerkt.
+
+## Testen
+Na het mergen zijn we erachter gekomen dat de images ook op de 'lessons' page zijn veranderd. Ik heb toen de images op de 'all playlists' page een class gegeven.
+
+<img src="https://github.com/Hadil24A/Pleasurable-UI/assets/144008714/3392e1d1-9aae-43e6-9fe7-92ce1d69e0d3" width="400px">
+
+# Donderdag 30 mei
+## Testen
+<img src= "https://github.com/Hadil24A/Pleasurable-UI/assets/144008714/67e9337a-6122-4f46-9a68-7ca1eaeb06c3" width="400px">
+
+Door een aantal aanpassingen in het design is de toegankelijkheid ook naar beneden gegaan, op dit moment is de score 84.
