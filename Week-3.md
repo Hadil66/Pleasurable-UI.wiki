@@ -45,6 +45,7 @@ if (hour >= 6 && hour < 18) {
 }
 ```
 [Commit](https://github.com/fdnd-task/pleasurable-ui/commit/933232b3c1d99a5692ce0bc8d081389e3cad2be7)
+> Deze code is in deze [branch](https://github.com/lisavanmansom/pleasurable-ui/tree/1-feature-homepage-hadil) te vinden.
 
 # Dinsdag 28 mei
 ## Schetsen
@@ -56,6 +57,8 @@ Ik heb een idee geschetst van de 'all playlist' page.
 <img src="https://github.com/Hadil24A/Pleasurable-UI/assets/144008714/958dbdcb-af50-4e32-aca0-5ea90d22f4db" width="500px">  
 
 ## Bouwen
+> De code is [hier](https://github.com/lisavanmansom/pleasurable-ui/tree/3-feature-playlistpage-hadil) te vinden.
+
 Bij het bouwen heb ik weer rekening gehouden met de code conventies. Nu heb ik dat gedaan door het nesten van de code.
 
 ```
