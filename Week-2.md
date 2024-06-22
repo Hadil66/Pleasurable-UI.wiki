@@ -36,5 +36,5 @@ Ik heb de muis animatie aangepast. Ik heb gebruik gemaakt van keyframes. Ik heb 
 
 <img src= "https://github.com/fdnd-task/pleasurable-ui/assets/144008714/b40e0ac3-c241-4c64-b4a0-4365f0a1019f" width="400px"> 
 
-Deze code is in deze [branch](https://github.com/lisavanmansom/pleasurable-ui/tree/1-feature-homepage-hadil) te vinden.
+> Deze code is in deze [branch](https://github.com/lisavanmansom/pleasurable-ui/tree/1-feature-homepage-hadil) te vinden.
 
